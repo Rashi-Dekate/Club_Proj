@@ -1,0 +1,120 @@
+/* #root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+} */
+ #root {
+  height: 100%;
+  width: 100%;
+}
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  padding: 20px; /* optional, can be 0 if you want edge-to-edge */
+  margin-left: 240px;
+}
+
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.myCustomStyle {
+  font-size: 1.2em;
+  text-decoration: underline;
+}
+/* Full app layout */
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* Main content wrapper */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+}
+
+/* Default page padding */
+.page-content {
+  flex: 1;
+  padding: 20px;
+  overflow: auto;
+}
+
+/* Studio special layout (nested sidebar + editor) */
+.studio-layout {
+  display: flex;
+  flex: 1;
+  height: 100%;
+}
+
+.studio-sidebar {
+  width: 220px;
+  background: #1f2937;
+  color: white;
+  padding: 20px;
+}
+
+.studio-editor {
+  flex: 1;
+  padding: 0; /* no padding, full stretch */
+  display: flex;
+  flex-direction: column;
+}
+/* Ensure text wraps in EditorJS readonly mode */
+.ce-block,
+.ce-block__content,
+.ce-paragraph {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+html, body {
+  height: 100%;
+  overflow-y: scroll;          /* Enable vertical scrolling */
+  scrollbar-width: none;       /* Hide scrollbar in Firefox */
+  -ms-overflow-style: none;    /* Hide scrollbar in IE and Edge */
+}
+
+body::-webkit-scrollbar,
+html::-webkit-scrollbar {
+  display: none;
+}
